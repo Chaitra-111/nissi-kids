@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nissi Kids Play School & Day Care | Where Little Wonders Bloom</title>
+  <meta name="description" content="Nissi Kids Play School & Day Care in Trichy offers premium early childhood education, play-based Montessori learning, safe day care, and school van facility.">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌱</text></svg>">
+
+  <!-- Google Fonts: Plus Jakarta Sans & Fredoka for friendly yet premium typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Canvas Confetti -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <span class="badge-pill">📢 2026–2027 Admissions Open</span>
+      <p class="announcement-text">
+        Enroll for Toddler, Play Group & Pre-K Batches! Van service available across Trichy.
+      </p>
+      <div class="announcement-contact">
+        <a href="tel:+919965645186" class="contact-link"><i class="fa-solid fa-phone"></i> +91 99656 45186</a>
+        <button class="btn-micro" onclick="openTourModal()">Book Free Trial Class</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="navbar">
+    <div class="container header-inner">
+      <!-- Logo -->
+      <a href="#" class="brand-logo">
+        <div class="logo-icon-wrap">
+          <i class="fa-solid fa-shapes"></i>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Nissi Kids</span>
+          <span class="brand-sub">Play School & Day Care</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-menu">
+        <a href="#philosophy" class="nav-link">Philosophy</a>
+        <a href="#programs" class="nav-link">Milestones</a>
+        <a href="#activities" class="nav-link">Activities</a>
+        <a href="#safety" class="nav-link">Safe Campus</a>
+        <a href="#routine" class="nav-link">A Day In Life</a>
+        <a href="#testimonials" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Location</a>
+      </nav>
+
+      <!-- Header Action CTAs -->
+      <div class="header-actions">
+        <a href="tel:+919965645186" class="btn-phone">
+          <i class="fa-solid fa-headset"></i>
+          <span>Helpdesk</span>
+        </a>
+        <button class="btn btn-primary" onclick="openTourModal()">
+          <span>Schedule Tour</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <nav class="mobile-nav">
+        <a href="#philosophy" onclick="toggleMobileMenu()">Philosophy</a>
+        <a href="#programs" onclick="toggleMobileMenu()">Milestone Programs</a>
+        <a href="#activities" onclick="toggleMobileMenu()">Play Activities</a>
+        <a href="#safety" onclick="toggleMobileMenu()">Campus Safety</a>
+        <a href="#routine" onclick="toggleMobileMenu()">A Day In Life</a>
+        <a href="#testimonials" onclick="toggleMobileMenu()">Parent Reviews</a>
+        <a href="#contact" onclick="toggleMobileMenu()">Contact & Location</a>
+        <button class="btn btn-primary full-width" onclick="openTourModal(); toggleMobileMenu();">Book a Tour</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section with Kid on the Swing -->
+  <section class="hero-section" id="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape-circle shape-1"></div>
+      <div class="shape-circle shape-2"></div>
+      <div class="shape-doodle doodle-star">✦</div>
+      <div class="shape-doodle doodle-leaf">🍃</div>
+      <div class="shape-doodle doodle-heart">💖</div>
+    </div>
+
+    <div class="container hero-grid">
+      <!-- Left Hero Text Content -->
+      <div class="hero-content">
+        <!-- Parent Rating Badge -->
+        <div class="rating-badge">
+          <div class="avatar-stack">
+            <span class="avatar av-1"><i class="fa-solid fa-user"></i></span>
+            <span class="avatar av-2"><i class="fa-solid fa-user"></i></span>
+            <span class="avatar av-3"><i class="fa-solid fa-user"></i></span>
+            <span class="avatar av-plus"><i class="fa-brands fa-google"></i></span>
+          </div>
+          <div class="rating-stars">
+            <div class="stars">★★★★★</div>
+            <span class="score-text"><strong>5.0</strong> / 5.0 (250+ Happy Trichy Parents)</span>
+          </div>
+        </div>
+
+        <!-- Main Headline -->
+        <h1 class="hero-title">
+          Where Little Minds <span class="highlight-curve">Dream Big</span> & Grow Brighter.
+        </h1>
+
+        <p class="hero-description">
+          Welcome to <strong>Nissi Kids</strong>, a joyful preschool & daycare where every child’s natural curiosity blossoms. Blending Montessori hands-on learning, loving care, and imaginative play to give your little one an inspiring start.
+        </p>
+
+        <!-- CTA Action Group -->
+        <div class="hero-cta-group">
+          <button class="btn btn-coral" onclick="openTourModal()">
+            <i class="fa-solid fa-calendar-check"></i>
+            <span>Schedule Campus Tour</span>
+          </button>
+          <a href="#programs" class="btn btn-outline-light">
+            <span>Explore Programs</span>
+            <i class="fa-solid fa-compass"></i>
+          </a>
+        </div>
+
+        <!-- Trust Stats Counter -->
+        <div class="hero-stats-row">
+          <div class="stat-item">
+            <span class="stat-number">12+</span>
+            <span class="stat-label">Years of Excellence</span>
+          </div>
+          <div class="stat-separator"></div>
+          <div class="stat-item">
+            <span class="stat-number">1:8</span>
+            <span class="stat-label">Teacher-Child Ratio</span>
+          </div>
+          <div class="stat-separator"></div>
+          <div class="stat-item">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Child-Safe & CCTV</span>
+          </div>
+          <div class="stat-separator"></div>
+          <div class="stat-item">
+            <span class="stat-number">GPS</span>
+            <span class="stat-label">Safe Van Fleet</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Hero Visual Showcase: The Boy on the Swing Animation -->
+      <div class="hero-visual-card">
+        <div class="swing-playground-scene" id="swingScene">
+          <!-- Top Beam & Tree Canopy -->
+          <div class="swing-canopy">
+            <div class="wooden-beam"></div>
+            <div class="vine vine-left">🌿</div>
+            <div class="vine vine-center">🍃</div>
+            <div class="vine vine-right">🌱</div>
+          </div>
+
+          <!-- Swinging Assembly (Ropes + Boy Cutout) -->
+          <div class="swing-assembly" id="swingAssembly">
+            <!-- Boy on the Swing cutout image provided by user with extended ropes -->
+            <div class="swing-rider-wrap" id="swingRider">
+              <img src="assets/boy_swing.png" alt="Happy little boy playing on the swing at Nissi Kids" class="swing-boy-img" id="swingBoyImg">
+              
+              <!-- Playful Speech Bubble on Swing -->
+              <div class="swing-speech-bubble" id="swingSpeech">
+                <span>Wheeeee! Joyful Play! 🎈</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Ground Shadow matching swing height -->
+          <div class="swing-ground-shadow" id="swingShadow"></div>
+
+          <!-- Floating Badges in Scene -->
+          <div class="scene-badge badge-top-right">
+            <i class="fa-solid fa-sun icon-sun"></i>
+            <div>
+              <strong>Outdoor Play Arena</strong>
+              <small>Sandpits, Swings & Slides</small>
+            </div>
+          </div>
+
+          <div class="scene-badge badge-bottom-left">
+            <i class="fa-solid fa-shield-heart icon-shield"></i>
+            <div>
+              <strong>Pure Joy Guarantee</strong>
+              <small>Loving, Certified Caretakers</small>
+            </div>
+          </div>
+
+          <!-- Interactive Control Pill -->
+          <div class="swing-interaction-hint" onclick="boostSwing()">
+            <i class="fa-solid fa-hand-sparkles"></i>
+            <span>Tap to Push the Swing!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Organic Cloud Wave Divider -->
+    <div class="cloud-divider-bottom">
+      <svg viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none">
+        <path d="M0,32L48,42.7C96,53,192,75,288,80C384,85,480,75,576,58.7C672,43,768,21,864,21.3C960,21,1056,43,1152,58.7C1248,75,1344,85,1392,90.7L1440,96L1440,120L1392,120C1344,120,1248,120,1152,120C1056,120,960,120,864,120C768,120,672,120,576,120C480,120,384,120,288,120C192,120,96,120,48,120L0,120Z" fill="#FAF8F5"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Philosophy & Educational Methodology -->
+  <section class="section philosophy-section" id="philosophy">
+    <div class="container">
+      <div class="section-badge-center">
+        <span class="badge-pill-outline">🌱 Our Heartfelt Philosophy</span>
+      </div>
+      <h2 class="section-title-center">Learning Through Joyful Play.</h2>
+      <p class="section-desc-center">
+        We believe every child is born a natural explorer. Our curriculum isn't about sitting still; it's about touching, moving, questioning, and discovering. We nurture cognitive curiosity and emotional empathy through experiential wonder.
+      </p>
+
+      <!-- 4 Core Pillars Grid -->
+      <div class="philosophy-grid">
+        <div class="philo-card card-green">
+          <div class="card-icon-wrap bg-mint">
+            <i class="fa-solid fa-puzzle-piece"></i>
+          </div>
+          <h3 class="card-title">Montessori Sensory Lab</h3>
+          <p class="card-text">
+            Natural wooden manipulatives, tactile sorting trays, and sensory bins that stimulate early problem-solving and fine motor coordination.
+          </p>
+          <div class="card-tag">Hands-on Growth</div>
+        </div>
+
+        <div class="philo-card card-coral">
+          <div class="card-icon-wrap bg-peach">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+          <h3 class="card-title">Emotional Security First</h3>
+          <p class="card-text">
+            Gentle transition protocols for separation anxiety, positive reinforcement, peer sharing circles, and attentive educator bonding.
+          </p>
+          <div class="card-tag">Safe Attachment</div>
+        </div>
+
+        <div class="philo-card card-yellow">
+          <div class="card-icon-wrap bg-lemon">
+            <i class="fa-solid fa-seedling"></i>
+          </div>
+          <h3 class="card-title">Nature & Green Campus</h3>
+          <p class="card-text">
+            Herb garden watering, outdoor sandbox construction, mud kitchens, and natural sunlight play to foster deep environmental respect.
+          </p>
+          <div class="card-tag">Eco-Exploration</div>
+        </div>
+
+        <div class="philo-card card-blue">
+          <div class="card-icon-wrap bg-ice">
+            <i class="fa-solid fa-masks-theater"></i>
+          </div>
+          <h3 class="card-title">Expressive Arts & Phonics</h3>
+          <p class="card-text">
+            Storybook puppetry, musical rhythms, dramatic play costumes, and phonetic games that make language fluency effortless and fun.
+          </p>
+          <div class="card-tag">Creative Voice</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tailored Learning Programs (By Milestone) -->
+  <section class="section programs-section" id="programs">
+    <div class="container">
+      <div class="section-badge-center">
+        <span class="badge-pill-outline">🎓 Tailored Programs</span>
+      </div>
+      <h2 class="section-title-center">Tailored Learning for Every Milestone.</h2>
+      <p class="section-desc-center">
+        Each age group possesses unique developmental wonders. Our progressive classrooms are carefully scaffolded to meet your child exactly where they thrive.
+      </p>
+
+      <!-- Program Milestone Cards -->
+      <div class="programs-grid">
+        <!-- 1. Toddler Care & Playgroup -->
+        <div class="program-card">
+          <div class="program-header">
+            <span class="age-badge">Age: 1.5 – 2.5 Years</span>
+            <span class="program-status">Filling Fast</span>
+          </div>
+          <div class="program-image-wrap">
+            <img src="assets/programs/toddler.jpg" alt="Toddler Wonder Playgroup students engaged in sensory learning" class="program-card-photo">
+            <div class="photo-overlay-tag">Tiny Seedlings</div>
+          </div>
+          <div class="program-body">
+            <h3 class="program-name">Toddler Wonder Playgroup</h3>
+            <p class="program-desc">
+              Focuses on speech emergence, gross motor coordination, sensory finger painting, and joyful separation comfort.
+            </p>
+            <ul class="program-perks">
+              <li><i class="fa-solid fa-check"></i> 1:6 Dedicated Nurturer Ratio</li>
+              <li><i class="fa-solid fa-check"></i> Diaper & Potty Training Support</li>
+              <li><i class="fa-solid fa-check"></i> Gentle Rhymes & Movement</li>
+            </ul>
+            <div class="program-footer">
+              <span class="batch-time"><i class="fa-regular fa-clock"></i> 9:00 AM – 12:00 PM</span>
+              <button class="btn btn-sm-primary" onclick="openTourModal('Toddler Wonder Playgroup')">Inquire</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Pre-KG (Nursery) -->
+        <div class="program-card featured-program">
+          <div class="program-header">
+            <span class="age-badge badge-featured">Age: 2.5 – 3.5 Years</span>
+            <span class="program-status status-pop">Most Popular</span>
+          </div>
+          <div class="program-image-wrap">
+            <img src="assets/programs/prekg.jpg" alt="Pre-KG preschool students engaged in classroom story and crafts" class="program-card-photo">
+            <div class="photo-overlay-tag">Junior Sprouts</div>
+          </div>
+          <div class="program-body">
+            <h3 class="program-name">Pre-KG Junior Discoverers</h3>
+            <p class="program-desc">
+              Fosters social vocabulary, peer collaboration, pre-writing pencil grip, tactile counting blocks, and science inquisitiveness.
+            </p>
+            <ul class="program-perks">
+              <li><i class="fa-solid fa-check"></i> 1:8 Montessori Certified Guide</li>
+              <li><i class="fa-solid fa-check"></i> Phonics & Storyland Castle</li>
+              <li><i class="fa-solid fa-check"></i> Splash & Sandpit Days</li>
+            </ul>
+            <div class="program-footer">
+              <span class="batch-time"><i class="fa-regular fa-clock"></i> 9:00 AM – 12:30 PM</span>
+              <button class="btn btn-coral" onclick="openTourModal('Pre-KG Junior Discoverers')">Inquire</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. LKG & UKG Kindergarten -->
+        <div class="program-card">
+          <div class="program-header">
+            <span class="age-badge">Age: 3.5 – 5.5 Years</span>
+            <span class="program-status">Active Enrollments</span>
+          </div>
+          <div class="program-image-wrap">
+            <img src="assets/programs/kindergarten.jpg" alt="Kindergarten students smiling with books and puzzles" class="program-card-photo">
+            <div class="photo-overlay-tag">Future Pioneers</div>
+          </div>
+          <div class="program-body">
+            <h3 class="program-name">Kindergarten (LKG & UKG)</h3>
+            <p class="program-desc">
+              Structured early literacy, numeracy comprehension, junior robotics/STEM kits, stage public speaking, and school readiness.
+            </p>
+            <ul class="program-perks">
+              <li><i class="fa-solid fa-check"></i> Foundation for Top Primary Schools</li>
+              <li><i class="fa-solid fa-check"></i> Logic Puzzles & Creative Drama</li>
+              <li><i class="fa-solid fa-check"></i> Annual Sports & Concert Stage</li>
+            </ul>
+            <div class="program-footer">
+              <span class="batch-time"><i class="fa-regular fa-clock"></i> 9:00 AM – 1:30 PM</span>
+              <button class="btn btn-sm-primary" onclick="openTourModal('Kindergarten (LKG & UKG)')">Inquire</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Extended Day Care & Crèche -->
+        <div class="program-card">
+          <div class="program-header">
+            <span class="age-badge">Age: 1 to 8 Years</span>
+            <span class="program-status">Full-Day Support</span>
+          </div>
+          <div class="program-image-wrap">
+            <img src="assets/programs/daycare.jpg" alt="Daycare children in safe creative play and nap rest setting" class="program-card-photo">
+            <div class="photo-overlay-tag">Loving Nest</div>
+          </div>
+          <div class="program-body">
+            <h3 class="program-name">Day Care & After-School Club</h3>
+            <p class="program-desc">
+              A peaceful home-away-from-home for working parents. Includes cozy ergonomic nap pods, warm wholesome meals, and guided homework help.
+            </p>
+            <ul class="program-perks">
+              <li><i class="fa-solid fa-check"></i> 8:00 AM – 6:30 PM Flexible Timings</li>
+              <li><i class="fa-solid fa-check"></i> Fresh Evening Snacks & Milk</li>
+              <li><i class="fa-solid fa-check"></i> Live Mobile CCTV Access</li>
+            </ul>
+            <div class="program-footer">
+              <span class="batch-time"><i class="fa-regular fa-clock"></i> Flexible Full/Half Day</span>
+              <button class="btn btn-sm-primary" onclick="openTourModal('Day Care & After-School Club')">Inquire</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Engaging Play School Activities with Natural Dora Runner -->
+  <section class="section activities-section" id="activities">
+    <div class="container">
+      <div class="section-badge-center">
+        <span class="badge-pill-outline">✨ Everyday Wonder</span>
+      </div>
+      <h2 class="section-title-center">Explore Our Joyful Activities & Playgrounds.</h2>
+      <p class="section-desc-center">
+        No two days are the same at Nissi Kids. Our campus combines expansive outdoor nature playgrounds, sensory discovery labs, and creative studios where little hands build lifelong confidence.
+      </p>
+
+      <!-- Dora The Explorer Naturally Moving Across Section (Pure Visual Design Element) -->
+      <div class="dora-activities-track" id="doraActivitiesTrack">
+        <div class="track-ground" id="doraTrackGround">
+          <div class="track-dashed-line"></div>
+          <span class="track-flower-deco tf-1">🌸</span>
+          <span class="track-flower-deco tf-2">🌼</span>
+          <span class="track-flower-deco tf-3">🌻</span>
+          <span class="track-flower-deco tf-4">🌷</span>
+          <span class="track-flower-deco tf-5">🌿</span>
+          
+          <!-- Naturally Animated Dora Character (Swapping stills naturally) -->
+          <div class="dora-character" id="doraChar">
+            <img src="assets/dora_pose_3.png" alt="Dora sprint stride" class="dora-frame frame-sprint active" id="frameSprint">
+            <img src="assets/dora_pose_1.png" alt="Dora leaping skip" class="dora-frame frame-leap" id="frameLeap">
+            <img src="assets/dora_pose_2.png" alt="Dora standing pose" class="dora-frame frame-stand" id="frameStand">
+            <div class="dora-shadow"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Professional Activity Cards Grid with Real Photography -->
+      <div class="activity-tiles-grid">
+        <!-- 1. Outdoor Playground -->
+        <div class="activity-card-pro">
+          <div class="act-card-img-wrap">
+            <img src="assets/activities/outdoor_play.jpg" alt="Children enjoying outdoor playground with slides and swings at preschool" class="act-card-img">
+            <span class="act-category-badge badge-green">Outdoor & Motor Skills</span>
+          </div>
+          <div class="act-card-body">
+            <h4 class="act-title">Sunny Adventure Playground</h4>
+            <p class="act-desc">
+              Custom-crafted timber climbing frames, toddler swings, wobble bridges, and soft-turf obstacle tracks for coordination and muscle development.
+            </p>
+            <div class="act-meta">
+              <span><i class="fa-regular fa-clock"></i> Daily 45 Mins</span>
+              <span><i class="fa-solid fa-tree"></i> 100% Outdoor Lawn</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Sensory Art & Clay -->
+        <div class="activity-card-pro">
+          <div class="act-card-img-wrap">
+            <img src="assets/activities/kids_art.jpg" alt="Toddlers exploring creative easel painting and vibrant colors" class="act-card-img">
+            <span class="act-category-badge badge-peach">Creative Expression</span>
+          </div>
+          <div class="act-card-body">
+            <h4 class="act-title">Little Picassos Art Studio</h4>
+            <p class="act-desc">
+              Non-toxic vegetable finger dyes, pottery clay sculpting, collage murals, and freehand easel painting to spark sensory imagination.
+            </p>
+            <div class="act-meta">
+              <span><i class="fa-regular fa-clock"></i> 3x Weekly</span>
+              <span><i class="fa-solid fa-palette"></i> Messy Play Lab</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Music, Beats & Rhythm -->
+        <div class="activity-card-pro">
+          <div class="act-card-img-wrap">
+            <img src="assets/activities/music_rhythm.jpg" alt="Kids playing musical instruments and singing in circle time" class="act-card-img">
+            <span class="act-category-badge badge-lemon">Auditory & Rhythm</span>
+          </div>
+          <div class="act-card-body">
+            <h4 class="act-title">Rhythm, Beats & Toddler Yoga</h4>
+            <p class="act-desc">
+              Percussion shakers, xylophone chimes, folk dancing, nursery rhyme aerobic movement, and gentle animal yoga stretches.
+            </p>
+            <div class="act-meta">
+              <span><i class="fa-regular fa-clock"></i> Daily Morning</span>
+              <span><i class="fa-solid fa-music"></i> Live Acoustics</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Tiny Botanists Garden -->
+        <div class="activity-card-pro">
+          <div class="act-card-img-wrap">
+            <img src="assets/activities/nature_garden.jpg" alt="Children tending to green vegetable garden beds outdoors" class="act-card-img">
+            <span class="act-category-badge badge-green">Eco-Discovery</span>
+          </div>
+          <div class="act-card-body">
+            <h4 class="act-title">Tiny Botanists Garden</h4>
+            <p class="act-desc">
+              Children plant real flower seeds, water leafy vegetable patches, observe friendly ladybugs, and learn deep environmental care.
+            </p>
+            <div class="act-meta">
+              <span><i class="fa-regular fa-clock"></i> Twice Weekly</span>
+              <span><i class="fa-solid fa-seedling"></i> Organic Patch</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Storyland & Puppetry Corner -->
+        <div class="activity-card-pro">
+          <div class="act-card-img-wrap">
+            <img src="assets/activities/story_castle.jpg" alt="Teacher reading big illustrated picture book to children in cozy library" class="act-card-img">
+            <span class="act-category-badge badge-blue">Language & Drama</span>
+          </div>
+          <div class="act-card-body">
+            <h4 class="act-title">Storyland & Cozy Reading Nook</h4>
+            <p class="act-desc">
+              Plush velvet beanbags, big picture book immersions, hand-puppet theatre shows, and vocabulary roleplay that foster early reading love.
+            </p>
+            <div class="act-meta">
+              <span><i class="fa-regular fa-clock"></i> Daily Noon</span>
+              <span><i class="fa-solid fa-book-open"></i> 500+ Books</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. STEM & Wooden Blocks Lab -->
+        <div class="activity-card-pro">
+          <div class="act-card-img-wrap">
+            <img src="assets/activities/stem_blocks.jpg" alt="Children building towers with Montessori wooden blocks and colorful shapes" class="act-card-img">
+            <span class="act-category-badge badge-purple">Spatial & Cognitive</span>
+          </div>
+          <div class="act-card-body">
+            <h4 class="act-title">Junior STEM & Wooden Blocks</h4>
+            <p class="act-desc">
+              Montessori sensory building cubes, magnetic tiles, mechanical gear wheels, and marble run mazes that develop spatial logic.
+            </p>
+            <div class="act-meta">
+              <span><i class="fa-regular fa-clock"></i> Daily Stations</span>
+              <span><i class="fa-solid fa-cubes"></i> Montessori Tools</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Campus Safety, Van & Care Standards ("A Safe Space to Shine") -->
+  <section class="section safety-section" id="safety">
+    <div class="container">
+      <div class="safety-wrapper">
+        <div class="safety-left">
+          <span class="badge-pill-coral">🛡️ Safety & Hygiene First</span>
+          <h2 class="safety-heading">A Safe Space Where Every Child Can Shine.</h2>
+          <p class="safety-intro">
+            We understand that entrusting your child is an act of pure faith. That's why Nissi Kids enforces stringent 360-degree security and pediatric sanitation benchmarks across every square foot.
+          </p>
+
+          <div class="safety-features-list">
+            <div class="safety-feat-item">
+              <div class="feat-icon"><i class="fa-solid fa-video"></i></div>
+              <div>
+                <h4>Live Parent CCTV Access</h4>
+                <p>Stream your child's classroom and playground activities securely right on your smartphone app.</p>
+              </div>
+            </div>
+
+            <div class="safety-feat-item">
+              <div class="feat-icon"><i class="fa-solid fa-van-shuttle"></i></div>
+              <div>
+                <h4>GPS-Monitored Safe Van Service</h4>
+                <p>Dedicated air-conditioned school vans covering Chella Tamil Nagar, No. 1 Tolgate, and all major Trichy routes with female caretakers.</p>
+              </div>
+            </div>
+
+            <div class="safety-feat-item">
+              <div class="feat-icon"><i class="fa-solid fa-user-nurse"></i></div>
+              <div>
+                <h4>Pediatric First-Aid & Trained Nurses</h4>
+                <p>Staff certified in pediatric CPR and first response, on-call doctors, and non-toxic hypoallergenic materials.</p>
+              </div>
+            </div>
+
+            <div class="safety-feat-item">
+              <div class="feat-icon"><i class="fa-solid fa-utensils"></i></div>
+              <div>
+                <h4>100% Wholesome Organic Meals</h4>
+                <p>Freshly cooked warm breakfasts, fruit snacks, and herbal soups approved by pediatric nutritionists.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Safety Card Visual Right -->
+        <div class="safety-right">
+          <div class="safety-infographic-card">
+            <div class="card-header-pill">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>ISO 9001:2015 Preschool Facility Standards</span>
+            </div>
+            
+            <div class="safety-metrics-grid">
+              <div class="metric-box">
+                <span class="metric-num">32+</span>
+                <span class="metric-text">HD Cameras Online</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">3x</span>
+                <span class="metric-text">Daily Sanitization Cycles</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">100%</span>
+                <span class="metric-text">Police Verified Staff</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">0</span>
+                <span class="metric-text">Compromises on Safety</span>
+              </div>
+            </div>
+
+            <div class="van-highlight-box">
+              <div class="van-icon"><i class="fa-solid fa-bus-simple"></i></div>
+              <div class="van-info">
+                <strong>Trichy School Van Facility Available!</strong>
+                <p>Doorstep pick-up & drop with speed governors, seatbelts, and verified female attendants.</p>
+              </div>
+            </div>
+
+            <div class="safety-cta-box">
+              <button class="btn btn-coral full-width" onclick="openTourModal()">
+                <span>Inspect Our Campus in Person</span>
+                <i class="fa-solid fa-calendar-days"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- A Day In The Life (Interactive Timeline) -->
+  <section class="section routine-section" id="routine">
+    <div class="container">
+      <div class="section-badge-center">
+        <span class="badge-pill-outline">⏰ Predictable, Loving Rhythm</span>
+      </div>
+      <h2 class="section-title-center">A Day in the Life at Nissi Kids.</h2>
+      <p class="section-desc-center">
+        Children thrive on predictable rhythms balanced with spontaneous joyful discovery. Here is what a typical magical morning looks like:
+      </p>
+
+      <div class="timeline-container">
+        <!-- Event 1 -->
+        <div class="timeline-item">
+          <div class="timeline-time">8:30 AM</div>
+          <div class="timeline-node"><i class="fa-solid fa-hand-peace"></i></div>
+          <div class="timeline-content">
+            <h4>Warm Smiles & Welcome Circle</h4>
+            <p>Gentle check-in, shoe rack organization, song greetings, and morning emotional check-ins.</p>
+          </div>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="timeline-item">
+          <div class="timeline-time">9:15 AM</div>
+          <div class="timeline-node"><i class="fa-solid fa-shapes"></i></div>
+          <div class="timeline-content">
+            <h4>Montessori Discovery Stations</h4>
+            <p>Self-directed hands-on exploration with tactile wooden blocks, sensory trays, and counting puzzles.</p>
+          </div>
+        </div>
+
+        <!-- Event 3 -->
+        <div class="timeline-item">
+          <div class="timeline-time">10:30 AM</div>
+          <div class="timeline-node"><i class="fa-solid fa-apple-whole"></i></div>
+          <div class="timeline-content">
+            <h4>Nutritious Snack & Table Etiquette</h4>
+            <p>Organic fruit slices, wholesome warm millet porridge, self-pouring water, and polite table manners.</p>
+          </div>
+        </div>
+
+        <!-- Event 4 -->
+        <div class="timeline-item highlight-node">
+          <div class="timeline-time">11:00 AM</div>
+          <div class="timeline-node"><i class="fa-solid fa-tree"></i></div>
+          <div class="timeline-content">
+            <h4>Outdoor Playground & Swing Play</h4>
+            <p>Swinging high on safe swings, sandbox digging, obstacle races, and soaking up vitamin D!</p>
+          </div>
+        </div>
+
+        <!-- Event 5 -->
+        <div class="timeline-item">
+          <div class="timeline-time">12:00 PM</div>
+          <div class="timeline-node"><i class="fa-solid fa-music"></i></div>
+          <div class="timeline-content">
+            <h4>Story Theatre & Phonics Jam</h4>
+            <p>Big picture book narratives, puppet interactions, rhythmic musical movement, and vocabulary games.</p>
+          </div>
+        </div>
+
+        <!-- Event 6 -->
+        <div class="timeline-item">
+          <div class="timeline-time">12:45 PM</div>
+          <div class="timeline-node"><i class="fa-solid fa-moon"></i></div>
+          <div class="timeline-content">
+            <h4>Happy Goodbye or Nap Pod Rest</h4>
+            <p>Half-day students depart via van/parents; full-day daycare students transition to cozy sleep pods.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Parent Testimonials -->
+  <section class="section testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-badge-center">
+        <span class="badge-pill-outline">❤️ Parent Heartstrings</span>
+      </div>
+      <h2 class="section-title-center">Loved by Kids. Trusted by Parents.</h2>
+      <p class="section-desc-center">
+        Don't just take our word for it. Here is why Trichy families call Nissi Kids their child’s second home.
+      </p>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            “My daughter used to cry even thinking about leaving me. Within two weeks at Nissi Kids, she literally runs towards her teacher with open arms every morning! The van driver and 'Akka' are so careful.”
+          </p>
+          <div class="testi-author">
+            <div class="author-avatar"><i class="fa-solid fa-user-tie"></i></div>
+            <div>
+              <strong>Dr. Aravind & Priya</strong>
+              <small>Parents of Ananya (3 yrs, Pre-KG)</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            “The live CCTV access gives us 100% peace of mind while we work. The curriculum is purely experiential—my son learned phonics through puppet songs without any stress. Highly recommended in Trichy!”
+          </p>
+          <div class="testi-author">
+            <div class="author-avatar"><i class="fa-solid fa-user-graduate"></i></div>
+            <div>
+              <strong>Karthik Sundaram</strong>
+              <small>Father of Advik (4 yrs, LKG)</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            “We transferred our toddler from another school because of poor hygiene. Nissi Kids is sparkling clean, the meals are genuinely organic, and the outdoor swing area is the highlight of my kid’s day!”
+          </p>
+          <div class="testi-author">
+            <div class="author-avatar"><i class="fa-solid fa-user-nurse"></i></div>
+            <div>
+              <strong>Meenakshi Rajesh</strong>
+              <small>Mother of Rithvik (2 yrs, Toddler)</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location & Campus Tour Section -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact-box-grid">
+        <!-- Contact Details Left -->
+        <div class="contact-info-col">
+          <span class="badge-pill-coral">📍 Visit Our Campus</span>
+          <h2 class="contact-title">Experience the Joyful Magic in Person.</h2>
+          <p class="contact-desc">
+            We welcome parents for personalized campus tours Monday through Saturday. Meet our educators, inspect the classrooms, and let your child explore our play arena!
+          </p>
+
+          <div class="contact-details-cards">
+            <div class="detail-card">
+              <i class="fa-solid fa-map-location-dot detail-icon"></i>
+              <div>
+                <strong>Our Address</strong>
+                <p>Chella Tamil Nagar, No. 1 Tolgate, Trichy, Tamil Nadu - 620020</p>
+                <small class="text-hint">Landmark: Near Toll Plaza, Easy Parking Available</small>
+              </div>
+            </div>
+
+            <div class="detail-card">
+              <i class="fa-solid fa-phone-volume detail-icon"></i>
+              <div>
+                <strong>Admissions & Van Inquiries</strong>
+                <p><a href="tel:+919965645186">+91 99656 45186</a> / <a href="tel:+919842412345">+91 98424 12345</a></p>
+                <small class="text-hint">WhatsApp available for instant brochure</small>
+              </div>
+            </div>
+
+            <div class="detail-card">
+              <i class="fa-solid fa-clock detail-icon"></i>
+              <div>
+                <strong>School & Day Care Hours</strong>
+                <p>Play School: Mon - Fri: 8:30 AM – 1:30 PM</p>
+                <p>Extended Day Care: Mon - Sat: 8:00 AM – 6:30 PM</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick WhatsApp CTA -->
+          <div class="whatsapp-cta-banner">
+            <a href="https://wa.me/919965645186?text=Hello%20Nissi%20Kids!%20I%20would%20like%20to%20know%20more%20about%20admissions%20and%20campus%20tours." target="_blank" class="btn btn-whatsapp">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>Chat with Admissions Director on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Booking Form Right -->
+        <div class="contact-form-col">
+          <div class="tour-booking-card">
+            <h3 class="form-title">Schedule a Personal Campus Tour</h3>
+            <p class="form-sub">Pick a convenient date and we will arrange a guided walkthrough + sensory play session for your child.</p>
+
+            <form id="tourBookingForm" onsubmit="handleTourSubmit(event)">
+              <div class="form-group">
+                <label for="parentName">Parent's Full Name *</label>
+                <input type="text" id="parentName" required placeholder="e.g. Priya Sharma" class="form-input">
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="parentPhone">Phone Number *</label>
+                  <input type="tel" id="parentPhone" required placeholder="+91 98765 43210" class="form-input">
+                </div>
+                <div class="form-group">
+                  <label for="childAge">Child's Age *</label>
+                  <select id="childAge" required class="form-input">
+                    <option value="" disabled selected>Select age</option>
+                    <option value="1.5-2.5">Toddler (1.5 - 2.5 yrs)</option>
+                    <option value="2.5-3.5">Pre-KG / Nursery (2.5 - 3.5 yrs)</option>
+                    <option value="3.5-5.5">Kindergarten LKG/UKG (3.5 - 5.5 yrs)</option>
+                    <option value="daycare">Day Care & Crèche</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="tourDate">Preferred Tour Date *</label>
+                  <input type="date" id="tourDate" required class="form-input">
+                </div>
+                <div class="form-group">
+                  <label for="vanNeeded">Need School Van? *</label>
+                  <select id="vanNeeded" required class="form-input">
+                    <option value="yes">Yes, Need Van Facility</option>
+                    <option value="no">No, Self Drop & Pick</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="notes">Questions or Special Notes (Optional)</label>
+                <textarea id="notes" rows="2" placeholder="Tell us about your child's interests or routine..." class="form-input"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-coral full-width btn-large">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>Confirm My Campus Tour Appointment</span>
+              </button>
+              <small class="form-privacy">🔒 Your contact details are 100% confidential. No spam.</small>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Modal for Scheduling Tour -->
+  <div class="modal-overlay" id="tourModal" onclick="closeTourModal(event)">
+    <div class="modal-card">
+      <button class="modal-close-btn" onclick="closeTourModal()">&times;</button>
+      <div class="modal-header">
+        <span class="modal-emoji">🎉</span>
+        <h3>Book Your Child's Free Demo Day</h3>
+        <p>Join us at Nissi Kids Play School, No.1 Tolgate, Trichy</p>
+      </div>
+      <form onsubmit="handleModalSubmit(event)" class="modal-form">
+        <div class="form-group">
+          <label>Parent Name</label>
+          <input type="text" id="modalParentName" required placeholder="Your Name" class="form-input">
+        </div>
+        <div class="form-group">
+          <label>Phone / WhatsApp Number</label>
+          <input type="tel" id="modalPhone" required placeholder="+91 99656 45186" class="form-input">
+        </div>
+        <div class="form-group">
+          <label>Program of Interest</label>
+          <select id="modalProgram" class="form-input">
+            <option value="Toddler Wonder Playgroup">Toddler Wonder Playgroup (1.5 - 2.5 yrs)</option>
+            <option value="Pre-KG Junior Discoverers">Pre-KG Junior Discoverers (2.5 - 3.5 yrs)</option>
+            <option value="Kindergarten (LKG & UKG)">Kindergarten (LKG & UKG)</option>
+            <option value="Day Care & After-School Club">Day Care & After-School Club</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-coral full-width">Claim Free Demo Pass</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Success Toast Notification -->
+  <div class="success-toast" id="successToast">
+    <div class="toast-icon">🎊</div>
+    <div class="toast-body">
+      <strong>Tour Appointment Confirmed!</strong>
+      <p id="toastMessage">We look forward to welcoming you to Nissi Kids!</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-col brand-col">
+        <div class="footer-logo">
+          <div class="logo-icon-wrap"><i class="fa-solid fa-shapes"></i></div>
+          <span class="brand-name">Nissi Kids</span>
+        </div>
+        <p class="footer-tagline">
+          Play School & Day Care. We Care For Your Child with unconditional love, scientific Montessori principles, and playful curiosity.
+        </p>
+        <div class="footer-badges">
+          <span class="f-badge">Certified Early Childhood Educators</span>
+          <span class="f-badge">Safe Van Route Coverage</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="f-title">Programs</h4>
+        <ul class="f-links">
+          <li><a href="#programs">Toddler Playgroup (1.5–2.5)</a></li>
+          <li><a href="#programs">Pre-KG / Nursery (2.5–3.5)</a></li>
+          <li><a href="#programs">Kindergarten LKG & UKG</a></li>
+          <li><a href="#programs">Extended Day Care & Crèche</a></li>
+          <li><a href="#programs">Summer Adventure Camps</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="f-title">Parent Resources</h4>
+        <ul class="f-links">
+          <li><a href="#philosophy">Montessori Philosophy</a></li>
+          <li><a href="#activities">Activity Curriculum</a></li>
+          <li><a href="#safety">CCTV & Safety Standards</a></li>
+          <li><a href="#routine">Daily Rhythm & Meals</a></li>
+          <li><a href="#testimonials">Parent Testimonials</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="f-title">Contact & Helpdesk</h4>
+        <ul class="f-contact-list">
+          <li><i class="fa-solid fa-location-dot"></i> Chella Tamil Nagar, No.1 Tolgate, Trichy - 620020</li>
+          <li><i class="fa-solid fa-phone"></i> +91 99656 45186</li>
+          <li><i class="fa-solid fa-envelope"></i> admissions@nissikidsschool.fake</li>
+          <li><i class="fa-solid fa-clock"></i> Mon – Sat: 8:00 AM – 6:30 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Nissi Kids Play School & Day Care. All rights reserved. Designed with ❤️ for joyful early childhood exploration.</p>
+      <div class="footer-sub-links">
+        <a href="#">Privacy Policy</a>
+        <span>•</span>
+        <a href="#">Child Safety Protocol</a>
+        <span>•</span>
+        <a href="#">Van Tracking</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
