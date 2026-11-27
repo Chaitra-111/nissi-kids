@@ -56,9 +56,9 @@ function loopNaturalDora(timestamp) {
   if (!doraTrack || !doraChar) return;
 
   const trackWidth = doraTrack.clientWidth;
-  const charWidth = 125;
-  const maxX = Math.max(100, trackWidth - charWidth - 15);
-  const minX = 15;
+  const charWidth = window.innerWidth <= 768 ? 95 : 125;
+  const maxX = Math.max(80, trackWidth - charWidth - 10);
+  const minX = 10;
 
   if (!doraNaturalState.isPausing) {
     // Advance position

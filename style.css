@@ -328,6 +328,7 @@ button {
   font-weight: 700;
   color: var(--color-primary);
   line-height: 1.1;
+  white-space: nowrap;
 }
 
 .brand-sub {
@@ -336,6 +337,7 @@ button {
   color: var(--color-coral);
   letter-spacing: 0.03em;
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .nav-menu {
@@ -2095,8 +2097,10 @@ button {
 }
 
 /* ==========================================================================
-   Responsive Breakpoints
+   Responsive Breakpoints - Fully Fluid & Optimized for All Screen Sizes
    ========================================================================== */
+
+/* Tablet View (<= 1024px) */
 @media (max-width: 1024px) {
   .hero-grid {
     grid-template-columns: 1fr;
@@ -2128,40 +2132,370 @@ button {
   }
 }
 
+/* Mobile & Tablet Portrait (<= 768px) */
 @media (max-width: 768px) {
+  /* Container & Layout */
+  .container {
+    padding: 0 16px;
+  }
+  .section {
+    padding: 56px 0;
+  }
+  .section-title-center {
+    font-size: 2rem;
+    line-height: 1.2;
+  }
+  .section-desc-center {
+    font-size: 0.95rem;
+    margin-bottom: 36px;
+  }
+
+  /* Header & Navigation */
+  .header-inner {
+    height: 64px;
+    padding: 0 16px;
+  }
+  .brand-logo {
+    gap: 8px;
+    max-width: calc(100% - 60px);
+  }
+  .logo-icon-wrap {
+    width: 36px;
+    height: 36px;
+    font-size: 1.1rem;
+    border-radius: 10px;
+    flex-shrink: 0;
+  }
+  .brand-name {
+    font-size: 1.18rem;
+    line-height: 1.1;
+  }
+  .brand-sub {
+    font-size: 0.65rem;
+  }
   .nav-menu,
-  .btn-phone {
-    display: none;
+  .btn-phone,
+  .header-actions .btn-primary {
+    display: none; /* Accessible in mobile drawer and hero */
   }
   .mobile-toggle {
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: var(--radius-sm);
+    background-color: var(--tint-mint);
+    color: var(--color-primary);
+    font-size: 1.2rem;
+  }
+
+  /* Announcement Bar */
+  .announcement-bar {
+    padding: 8px 0;
+    font-size: 0.8rem;
+  }
+  .announcement-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 6px;
+    justify-content: center;
+  }
+  .announcement-contact {
+    display: none;
+  }
+
+  /* Hero Section */
+  .hero-section {
+    padding: 36px 0 64px;
+  }
+  .hero-grid {
+    gap: 32px;
+  }
+  .rating-badge {
+    max-width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 0.78rem;
+    padding: 6px 12px;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+  .score-text {
+    font-size: 0.78rem;
+    white-space: normal;
+    text-align: center;
   }
   .hero-title {
-    font-size: 2.6rem;
+    font-size: clamp(1.85rem, 6.5vw, 2.5rem);
+    line-height: 1.2;
+    margin-bottom: 14px;
+    max-width: 100%;
+    word-break: break-word;
   }
+  .hero-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 24px;
+    max-width: 100%;
+  }
+  .hero-cta-group {
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    margin-bottom: 32px;
+  }
+  .hero-cta-group .btn {
+    width: 100%;
+    max-width: 320px;
+    padding: 12px 24px;
+  }
+  .shape-doodle {
+    display: none; /* Prevent floating emojis from overlapping text */
+  }
+
+  /* Hero 2x2 Stats Grid on Mobile */
+  .hero-stats-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+  }
+  .stat-separator {
+    display: none;
+  }
+  .stat-item {
+    text-align: center;
+  }
+  .stat-number {
+    font-size: 1.6rem;
+  }
+  .stat-label {
+    font-size: 0.72rem;
+  }
+
+  /* The Boy on Swing Scene on Mobile */
+  .hero-visual-card {
+    width: 100%;
+  }
+  .swing-playground-scene {
+    width: 100%;
+    max-width: 330px;
+    height: 440px;
+    padding: 16px;
+    overflow: hidden;
+    margin: 0 auto;
+  }
+  .swing-canopy {
+    width: 90%;
+  }
+  .swing-assembly {
+    width: 230px;
+    height: 360px;
+  }
+  .swing-rider-wrap {
+    width: 230px;
+  }
+  .swing-speech-bubble {
+    right: 8px;
+    top: 55px; /* Clear of the top wooden beam and vine leaves */
+    font-size: 0.78rem;
+    padding: 6px 12px;
+    white-space: nowrap;
+    text-align: center;
+    z-index: 15;
+  }
+  .scene-badge {
+    display: none; /* Clean and uncluttered on mobile screens */
+  }
+  .swing-interaction-hint {
+    bottom: 14px;
+    font-size: 0.8rem;
+    padding: 8px 18px;
+  }
+
+  /* Dora Character Runner on Mobile */
+  .dora-activities-track {
+    padding: 0 0 16px;
+    margin-bottom: 24px;
+  }
+  .track-ground {
+    height: 135px;
+  }
+  .dora-character {
+    width: 95px;
+    height: 120px;
+  }
+
+  /* Grids: 1 Column on Mobile */
+  .philosophy-grid,
+  .programs-grid,
   .activity-tiles-grid,
   .testimonials-grid {
     grid-template-columns: 1fr;
+    gap: 20px;
   }
+
+  /* Program Cards on Mobile */
+  .program-image-wrap {
+    height: 180px;
+  }
+  .program-header {
+    padding: 12px 16px;
+  }
+  .program-body {
+    padding: 18px 16px;
+  }
+  .program-footer {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .batch-time {
+    font-size: 0.78rem;
+  }
+
+  /* Activities Cards on Mobile */
+  .act-card-img-wrap {
+    height: 180px;
+  }
+  .act-card-body {
+    padding: 20px 16px;
+  }
+
+  /* Safety & Contact Sections */
+  .safety-wrapper,
+  .contact-box-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .safety-heading,
+  .contact-title {
+    font-size: 1.85rem;
+    line-height: 1.25;
+  }
+  .safety-intro,
+  .contact-desc {
+    font-size: 0.95rem;
+  }
+  .safety-infographic-card,
+  .tour-booking-card {
+    padding: 24px 18px;
+  }
+  .safety-metrics-grid {
+    gap: 10px;
+  }
+  .metric-box {
+    padding: 12px 8px;
+  }
+  .metric-num {
+    font-size: 1.5rem;
+  }
+  .metric-text {
+    font-size: 0.72rem;
+  }
+
+  /* Tour Booking Form on Mobile */
+  .form-row {
+    grid-template-columns: 1fr; /* Stack into 1 column */
+    gap: 16px;
+  }
+  .form-group label {
+    font-size: 0.82rem;
+  }
+  .form-input {
+    height: 48px;
+    font-size: 0.9rem;
+    padding: 10px 14px;
+    box-sizing: border-box;
+  }
+  select.form-input {
+    background-color: #FFFFFF;
+  }
+  textarea.form-input {
+    height: auto;
+  }
+
+  /* Daily Routine Timeline on Mobile */
   .timeline-container::before {
-    left: 40px;
+    left: 20px;
   }
   .timeline-item {
     flex-direction: column;
-    gap: 12px;
-    padding-left: 60px;
+    gap: 8px;
+    padding-left: 48px;
+    position: relative;
+    margin-bottom: 24px;
   }
   .timeline-time {
     width: auto;
     text-align: left;
+    font-size: 0.88rem;
     padding-top: 0;
   }
   .timeline-node {
     position: absolute;
-    left: 18px;
+    left: 0;
     top: 0;
+    width: 38px;
+    height: 38px;
+    font-size: 0.95rem;
+  }
+  .timeline-content {
+    padding: 16px 18px;
+  }
+  .timeline-content h4 {
+    font-size: 1.05rem;
+  }
+  .timeline-content p {
+    font-size: 0.88rem;
+  }
+
+  /* Modal on Mobile */
+  .modal-card {
+    padding: 28px 20px;
+    max-width: 92vw;
+  }
+  .modal-header h3 {
+    font-size: 1.35rem;
+  }
+
+  /* Footer on Mobile */
+  .site-footer {
+    padding: 48px 0 24px;
   }
   .footer-top {
     grid-template-columns: 1fr;
+    gap: 28px;
+    margin-bottom: 32px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+}
+
+/* Extra Small Phones (<= 380px) */
+@media (max-width: 380px) {
+  .hero-title {
+    font-size: 1.7rem;
+  }
+  .brand-name {
+    font-size: 1.05rem;
+  }
+  .swing-playground-scene {
+    max-width: 290px;
+    height: 430px;
+  }
+  .swing-assembly {
+    width: 210px;
+    height: 350px;
+  }
+  .swing-rider-wrap {
+    width: 210px;
   }
 }
